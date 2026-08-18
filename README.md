@@ -1,4 +1,4 @@
-# Vrinda-Store-Annual-Sales-Dashboard
+
 # 📊 Vrinda Store Annual Sales Dashboard 2022
 
 An interactive **Microsoft Excel dashboard** built to analyze sales performance, customer demographics, order status, sales channels, and state-wise performance for Vrinda Store.
@@ -28,7 +28,6 @@ The goal of this project is to transform raw sales data into actionable business
 
 ## 📈 Dashboard
 
-![Vrinda Store Sales Dashboard](dashboard.png)
 
 The dashboard provides interactive analysis of:
 
@@ -61,8 +60,8 @@ The dashboard provides interactive analysis of:
 ```text
 Vrinda-Store-Sales-Analysis/
 │
-├── Vrinda_Store_Annual_Sales_Report_2022.xlsx
-├── dashboard.png
+├── Vrinda Store Data Analysis.xlsx
+├── Vrinda store annual sales dashboard.png
 └── README.md
 ```
 
